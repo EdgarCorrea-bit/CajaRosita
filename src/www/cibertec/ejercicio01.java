@@ -76,7 +76,7 @@ public class ejercicio01 implements ActionListener {
 		frmMochila.getContentPane().add(textField);
 		textField.setColumns(10);
 		
-		btnNewButton = new JButton("Procesar");
+		btnNewButton = new JButton("Ejecutar");
 		btnNewButton.addActionListener(this);
 		btnNewButton.setBounds(319, 6, 84, 20);
 		frmMochila.getContentPane().add(btnNewButton);
